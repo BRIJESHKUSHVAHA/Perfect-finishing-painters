@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfect Finishing Painters</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#ff7b00,#ffb300);
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero-content p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#ff7b00;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+margin:10px;
+}
+
+.btn:hover{
+background:#e96e00;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+margin-bottom:40px;
+color:#222;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#ff7b00;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.gallery div{
+height:220px;
+border-radius:15px;
+background:#ddd;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+.review{
+text-align:center;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.stars{
+font-size:35px;
+color:gold;
+margin-bottom:10px;
+}
+
+.contact{
+background:#222;
+color:white;
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Perfect Finishing Painters</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Perfect Finishing Painters</h1>
+
+<p>Professional House, Flat & Office Painting Services</p>
+
+<a href="tel:8688450615" class="btn">Call Now</a>
+
+<a href="https://wa.me/918688450615" class="btn">WhatsApp</a>
+
+</div>
+
+</section>
+
+<section class="section" id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>House Painting</h3>
+<p>Premium interior and exterior painting.</p>
+</div>
+
+<div class="card">
+<h3>Flat Painting</h3>
+<p>Modern finishing for apartments and flats.</p>
+</div>
+
+<div class="card">
+<h3>Texture Design</h3>
+<p>Luxury texture and designer wall finishes.</p>
+</div>
+
+<div class="card">
+<h3>Waterproofing</h3>
+<p>Long-lasting wall protection solutions.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="gallery">
+
+<h2 class="title">Our Projects</h2>
+
+<div class="gallery">
+
+<div>Your Photo Here</div>
+<div>Your Photo Here</div>
+<div>Your Photo Here</div>
+
+</div>
+
+</section>
+
+<section class="section" id="reviews">
+
+<h2 class="title">Customer Reviews</h2>
+
+<div class="review">
+
+<div class="stars">★★★★★</div>
+
+<p>Excellent painting work and professional finishing.</p>
+
+<strong>Happy Customer</strong>
+
+</div>
+
+</section>
+
+<section class="section contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>Brijesh Kumar</p>
+
+<p>📞 8688450615</p>
+
+<p>📍Hyderabad   Nagar Dargah</p>
+
+</section>
+
+<footer>
+
+© 2026 Perfect Finishing Painters. All Rights Reserved.
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/918688450615">
+WhatsApp
+</a>
+
+</body>
+</html>
